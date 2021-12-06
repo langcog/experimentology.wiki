@@ -2,23 +2,31 @@
 
 Who's working on what at the moment?
 
-* [ ] - Intro - Mike
-* [ ] - Replication
+* [x] - Intro - Mike
+* [x] - Replication - Mike
 * [ ] - Ethics - Rondeline
+---
+* [x] - Estimation - Mike, Maya, Nicholas
+* [x] - Inference - Mike, Maya, Nicholas
+* [ ] - Models - Maya & Mike
+---
 * [x] - Measurement - Mike
-* [ ] - Design
-* [ ] - Inference - Mike 
-* [ ] - Models
-* [ ] - Sampling
-* [ ] - Preregistration - Tom
-* [ ] - Selection
+* [ ] - Design - Mike
+* [ ] - Sampling - Mike
+* [x] - Preregistration - Tom
+---
+* [ ] - Strategy
 * [ ] - Collection 
-* [ ] - Management
-* [ ] - Visualization - Robert
-* [ ] - EDA - 
-* [ ] - Writing - 
-* [ ] - Meta-analysis - Nicholas and Maya
+* [x] - Management - Mike
+---
+* [x] - Visualization - Robert
+* [ ] - EDA - Mika
+* [ ] - Writing - Tom
+* [x] - Meta-analysis - Nicholas and Maya
 * [ ] - Conclusions
-* [ ] - Appendices - Julie
-
-
+---
+* [x] - github
+* [x] - markdown
+* [x] - tidyverse
+* [x] - ggplot
+* [x] - Instructor - Julie
