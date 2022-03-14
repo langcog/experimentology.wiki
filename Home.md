@@ -3,7 +3,7 @@
 Who's working on what at the moment?
 
 * [x] - Intro - Mike
-* [x] - Replication - Mike
+* [x] - Replication - Mike (Tom to review)
 * [ ] - Ethics - Rondeline
 ---
 * [x] - Estimation - Mike, Maya, Nicholas
@@ -17,7 +17,7 @@ Who's working on what at the moment?
 ---
 * [ ] - Strategy
 * [ ] - Collection 
-* [x] - Management - Mike
+* [x] - Management - Mike (Tom to review)
 ---
 * [x] - Visualization - Robert
 * [ ] - EDA - Mika
