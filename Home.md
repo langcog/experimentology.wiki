@@ -2,8 +2,9 @@
 
 Who's working on what at the moment?
 
-* [x] - Intro - Mike
-* [x] - Replication - Mike (Tom to review)
+* [x] - Experiments - Mike 
+* [x] - Theory - Mike
+* [x] - Replication - Mike - Maya reviewed
 * [ ] - Ethics - Rondeline
 ---
 * [x] - Estimation - Mike, Maya, Nicholas
@@ -11,18 +12,19 @@ Who's working on what at the moment?
 * [ ] - Models - Maya & Mike
 ---
 * [x] - Measurement - Mike
-* [ ] - Design - Mike
+* [x] - Design - Mike
 * [ ] - Sampling - Mike
-* [x] - Preregistration - Tom
+* [ ] - Strategy - Mike
 ---
-* [ ] - Strategy
-* [ ] - Collection 
-* [x] - Management - Mike (Tom to review)
+* [x] - Preregistration - Tom - Mike reviewed
+* [ ] - Recruitment & consent - 
+* [ ] - Data collection - 
+* [x] - Project management - Mike - Tom reviewed
 ---
 * [x] - Visualization - Robert
 * [ ] - EDA - Mika
 * [ ] - Writing - Tom
-* [x] - Meta-analysis - Nicholas and Maya
+* [x] - Meta-analysis - Nicholas and Maya - Mike reviewed
 * [ ] - Conclusions
 ---
 * [x] - github
