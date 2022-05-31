@@ -11,8 +11,8 @@ Who's working on what at the moment?
 * [x] - Inference - Mike, Maya, Nicholas
 * [ ] - Models - Maya & Mike
 ---
-* [x] - Measurement - Mike
-* [x] - Design - Mike
+* [x] - Measurement - Mike (reviewer: Robert)
+* [x] - Design - Mike (reviewer: Robert)
 * [ ] - Sampling - Mike
 * [ ] - Strategy -
 ---
