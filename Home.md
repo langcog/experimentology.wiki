@@ -14,7 +14,7 @@ Who's working on what at the moment?
 * [x] - Measurement - Mike
 * [x] - Design - Mike
 * [ ] - Sampling - Mike
-* [ ] - Strategy - Mike
+* [ ] - Strategy -
 ---
 * [x] - Preregistration - Tom - Mike reviewed
 * [ ] - Recruitment & consent - 
