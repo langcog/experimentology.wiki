@@ -2,7 +2,7 @@
 
 Who's working on what at the moment?
 
-* [x] - Experiments - Mike 
+* [x] - Experiments - Mike (Nicholas can review)
 * [x] - Theory - Mike
 * [x] - Replication - Mike - Maya reviewed
 * [ ] - Ethics - Rondeline
@@ -23,7 +23,7 @@ Who's working on what at the moment?
 ---
 * [x] - Visualization - Robert
 * [ ] - EDA - Mika
-* [ ] - Writing - Tom
+* [ ] - Writing - Tom (Nicholas can review)
 * [x] - Meta-analysis - Nicholas and Maya - Mike reviewed
 * [ ] - Conclusions
 ---
