@@ -2,29 +2,29 @@
 
 Who's working on what at the moment?
 
-* [x] - Experiments - Mike (Nicholas can review)
-* [x] - Theory - Mike
-* [x] - Replication - Mike - Maya reviewed
-* [ ] - Ethics - Rondeline
+* [x] - Experiments - Mike - TODO Nicholas
+* [x] - Theory - Mike - TODO Nicholas
+* [x] - Replication - Mike - Maya reviewed - TODO Mike
+* [x] - Ethics - Rondeline - TODO Mike 
 ---
-* [x] - Estimation - Mike, Maya, Nicholas (Julie reviewed)
+* [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - TODO Mike
 * [x] - Inference - Mike, Maya, Nicholas (Julie can review)
-* [ ] - Models - Maya & Mike
+* [x] - Models - Maya & Mike - TODO Mike
 ---
-* [x] - Measurement - Mike (reviewer: Robert)
-* [x] - Design - Mike (reviewer: Robert)
-* [ ] - Sampling - Mike
+* [x] - Measurement - Mike - TODO Robert 
+* [x] - Design - Mike - TODO Robert
+* [ ] - Sampling - TODO Mike
 * [ ] - Strategy -
 ---
 * [x] - Preregistration - Tom - Mike reviewed
-* [ ] - Recruitment & consent - 
+* [x] - Recruitment & consent - Rondeline - TODO Mike
 * [ ] - Data collection - 
-* [x] - Project management - Mike - Tom reviewed
+* [x] - Project management - Mike - Tom reviewed - Mike integrated - DRAFT DONE
 ---
-* [x] - Visualization - Robert
-* [ ] - EDA - Mika
-* [ ] - Writing - Tom (Nicholas can review)
-* [x] - Meta-analysis - Nicholas and Maya - Mike reviewed
+* [x] - Visualization - Robert - Mike reviewed - TODO Robert
+* [ ] - EDA - TODO Mika
+* [ ] - Writing - TODO Tom (Nicholas can review)
+* [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya integrated - DRAFT DONE
 * [ ] - Conclusions
 ---
 * [x] - github
