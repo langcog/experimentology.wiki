@@ -7,7 +7,7 @@ Who's working on what at the moment?
 * [x] - Replication - Mike - Maya reviewed
 * [ ] - Ethics - Rondeline
 ---
-* [x] - Estimation - Mike, Maya, Nicholas (Julie can review)
+* [x] - Estimation - Mike, Maya, Nicholas (Julie reviewed)
 * [x] - Inference - Mike, Maya, Nicholas (Julie can review)
 * [ ] - Models - Maya & Mike
 ---
