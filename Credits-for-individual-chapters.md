@@ -14,7 +14,7 @@ Key: W - wrote primary draft, C - cowrote primary draft, E - edits
 * Models - Maya (C), Mike (C)
 * Measurement - Mike (W)
 * Design - Mike (W)
-* Sampling - 
+* Sampling - Mike (W)
 * Preregistration - Tom (W), Mike (E)
 * Data collection - Rondeline (C), Mike (C)
 * Project management - Mike (W), Tom (E)
