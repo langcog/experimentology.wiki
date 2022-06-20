@@ -2,28 +2,26 @@
 
 Who's working on what at the moment?
 
-* [x] - Experiments - Mike - TODO Nicholas
+* [x] - Experiments - Mike - Nicholas 
 * [x] - Theory - Mike - TODO Nicholas
-* [x] - Replication - Mike - Maya reviewed - TODO Mike
-* [x] - Ethics - Rondeline - TODO Mike 
+* [x] - Replication - Mike - Maya reviewed - Mike
+* [x] - Ethics - Rondeline - Mike edited 
 ---
-* [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - TODO Mike
-* [x] - Inference - Mike, Maya, Nicholas (Julie can review)
-* [x] - Models - Maya & Mike - TODO Mike
+* [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized
+* [x] - Inference - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized
+* [x] - Models - Maya & Mike - Mike - TODO Maya
 ---
 * [x] - Measurement - Mike - TODO Robert 
 * [x] - Design - Mike - TODO Robert
-* [ ] - Sampling - TODO Mike
-* [ ] - Strategy -
+* [x] - Sampling - Mike
 ---
 * [x] - Preregistration - Tom - Mike reviewed
 * [x] - Recruitment & consent - Rondeline - TODO Mike
-* [ ] - Data collection - 
+* [x] - Data collection - Mike
 * [x] - Project management - Mike - Tom reviewed - Mike integrated - DRAFT DONE
 ---
 * [x] - Visualization - Robert - Mike reviewed - TODO Robert
-* [ ] - EDA - TODO Mika
-* [ ] - Writing - TODO Tom (Nicholas can review)
+* [X] - Writing - Tom - TODO Nicholas
 * [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya integrated - DRAFT DONE
 * [ ] - Conclusions
 ---
