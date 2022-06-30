@@ -9,7 +9,7 @@ Who's working on what at the moment?
 ---
 * [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized
 * [x] - Inference - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized
-* [x] - Models - Maya & Mike - Mike - TODO Maya
+* [x] - Models - Maya & Mike - Mike - Maya reviewed
 ---
 * [x] - Measurement - Mike - TODO Robert 
 * [x] - Design - Mike - TODO Robert
