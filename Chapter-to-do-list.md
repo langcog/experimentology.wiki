@@ -11,17 +11,16 @@ Who's working on what at the moment?
 * [x] - Inference - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized
 * [x] - Models - Maya & Mike - Mike - Maya reviewed
 ---
-* [x] - Measurement - Mike - TODO Robert 
-* [x] - Design - Mike - TODO Robert
-* [x] - Sampling - Mike
+* [x] - Measurement - Mike - TODO Robert review
+* [x] - Design - Mike - TODO Robert review & Nicholas review (demand characteristics)
+* [x] - Sampling - Mike - TODO Julie review
 ---
 * [x] - Preregistration - Tom - Mike reviewed
-* [x] - Recruitment & consent - Rondeline - TODO Mike
-* [x] - Data collection - Mike
+* [x] - Data collection - Rondeline & Mike - TODO Julie review
 * [x] - Project management - Mike - Tom reviewed - Mike integrated - DRAFT DONE
 ---
 * [x] - Visualization - Robert - Mike reviewed - TODO Robert
-* [X] - Writing - Tom - TODO Nicholas
+* [X] - Writing - Tom - TODO Mike
 * [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya integrated - DRAFT DONE
 * [ ] - Conclusions
 ---
