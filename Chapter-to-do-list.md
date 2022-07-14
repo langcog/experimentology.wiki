@@ -2,8 +2,8 @@
 
 Who's working on what at the moment?
 
-* [x] - Experiments - Mike - Nicholas 
-* [x] - Theory - Mike - TODO Nicholas
+* [x] - Experiments - Mike - Nicholas  [draft ready]
+* [x] - Theory - Mike - Nicholas reviewed
 * [x] - Replication - Mike - Maya reviewed - Mike
 * [x] - Ethics - Rondeline - Mike edited 
 ---
