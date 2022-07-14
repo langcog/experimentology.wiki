@@ -4,9 +4,9 @@ Goal is to track contributions to each part of the manuscript. Feel free to edit
 
 Key: W - wrote primary draft, C - cowrote primary draft, E - edits
 
-* Intro - Mike (W)
-* Experiments - Mike (W)
-* Theory - Mike (W)
+* Intro - Mike (W) 
+* Experiments - Mike (W), Nicholas (E)
+* Theory - Mike (W), Nicholas (E)
 * Replication - Mike (W), Maya (E) 
 * Ethics - Rondeline (W), Mike (C)
 * Estimation - Maya (C), Nicholas (C), Mike (C), Julie (E)
