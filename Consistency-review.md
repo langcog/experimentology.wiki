@@ -22,3 +22,6 @@
 ### exercises
 - check and consolidate
 - add when required
+
+### further readings
+- need to add 2-3 recommended readings in a box
