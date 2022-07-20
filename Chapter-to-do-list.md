@@ -12,7 +12,7 @@ Who's working on what at the moment?
 * [x] - Models - Maya & Mike - Mike - Maya reviewed
 ---
 * [x] - Measurement - Mike - TODO Robert review
-* [x] - Design - Mike - TODO Robert review & Nicholas review (demand characteristics)
+* [x] - Design - Mike - Nicholas reviewed - TODO Robert review
 * [x] - Sampling - Mike - TODO Julie review
 ---
 * [x] - Preregistration - Tom - Mike reviewed
@@ -21,7 +21,7 @@ Who's working on what at the moment?
 ---
 * [x] - Visualization - Robert - Mike reviewed - TODO Robert
 * [X] - Writing - Tom - TODO Mike
-* [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya integrated - DRAFT DONE
+* [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya and Nicholas integrated - DRAFT DONE
 * [ ] - Conclusions
 ---
 * [x] - github
