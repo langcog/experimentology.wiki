@@ -2,22 +2,22 @@
 
 Who's working on what at the moment?
 
-* [x] - Experiments - Mike - Nicholas  [draft ready]
-* [x] - Theory - Mike - Nicholas reviewed
-* [x] - Replication - Mike - Maya reviewed - Mike
-* [x] - Ethics - Rondeline - Mike edited 
+* [x] - Experiments - Mike - Nicholas  [draft ready] - TODO Mike
+* [x] - Theory - Mike - Nicholas reviewed - TODO Mike
+* [x] - Replication - Mike - Maya reviewed - Mike - DONE
+* [x] - Ethics - Rondeline - Mike edited - TODO Rondeline
 ---
-* [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized
-* [x] - Inference - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized
-* [x] - Models - Maya & Mike - Mike - Maya reviewed
+* [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized - DONE [modulo notation]
+* [x] - Inference - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized - DONE
+* [x] - Models - Maya & Mike - Mike - Maya reviewed - TODO Mike
 ---
-* [x] - Measurement - Mike - TODO Robert review
-* [x] - Design - Mike - Nicholas reviewed - TODO Robert review
+* [x] - Measurement - Mike - TODO Robert review - 
+* [x] - Design - Mike - Nicholas reviewed - TODO Robert review - TODO Mike
 * [x] - Sampling - Mike - TODO Julie review
 ---
-* [x] - Preregistration - Tom - Mike reviewed
-* [x] - Data collection - Rondeline & Mike - TODO Julie review
-* [x] - Project management - Mike - Tom reviewed - Mike integrated - DRAFT DONE
+* [x] - Preregistration - Tom - Mike reviewed - Tom synthesized - DONE [modulo illustrations]
+* [x] - Data collection - Rondeline & Mike - TODO Julie review - 
+* [x] - Project management - Mike - Tom reviewed - Mike integrated - DONE
 ---
 * [x] - Visualization - Robert - Mike reviewed - TODO Robert
 * [X] - Writing - Tom - TODO Mike
