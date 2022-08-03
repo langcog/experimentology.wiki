@@ -13,10 +13,10 @@ Who's working on what at the moment?
 ---
 * [x] - Measurement - Mike - TODO Robert review - 
 * [x] - Design - Mike - Nicholas reviewed - TODO Robert review - TODO Mike
-* [x] - Sampling - Mike - TODO Tom review
+* [x] - Sampling - Mike - Julie reviewed
 ---
 * [x] - Preregistration - Tom - Mike reviewed - Tom synthesized - DONE [modulo illustrations]
-* [x] - Data collection - Rondeline & Mike - TODO Julie review - 
+* [x] - Data collection - Rondeline & Mike - TODO Tom review - 
 * [x] - Project management - Mike - Tom reviewed - Mike integrated - DONE
 ---
 * [x] - Visualization - Robert - Mike reviewed - TODO Robert
