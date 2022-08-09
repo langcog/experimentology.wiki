@@ -7,7 +7,7 @@ Who's working on what at the moment?
 * [x] - Replication - Mike - Maya reviewed - Mike - DONE
 * [x] - Ethics - Rondeline - Mike edited - TODO Rondeline
 ---
-* [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized - DONE [modulo notation]
+* [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized - DONE
 * [x] - Inference - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized - DONE
 * [x] - Models - Maya & Mike - Mike - Maya reviewed - TODO Mike
 ---
@@ -15,8 +15,8 @@ Who's working on what at the moment?
 * [x] - Design - Mike - Nicholas reviewed - TODO Robert review - TODO Mike
 * [x] - Sampling - Mike - Julie reviewed
 ---
-* [x] - Preregistration - Tom - Mike reviewed - Tom synthesized - DONE [modulo illustrations]
-* [x] - Data collection - Rondeline & Mike - TODO Tom review - 
+* [x] - Preregistration - Tom - Mike reviewed - Tom synthesized - DONE 
+* [x] - Data collection - Rondeline & Mike - Tom review - DONE
 * [x] - Project management - Mike - Tom reviewed - Mike integrated - DONE
 ---
 * [x] - Visualization - Robert - Mike reviewed - TODO Robert
