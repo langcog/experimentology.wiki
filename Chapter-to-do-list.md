@@ -13,7 +13,7 @@ Who's working on what at the moment?
 ---
 * [x] - Measurement - Mike - TODO Robert review - 
 * [x] - Design - Mike - Nicholas reviewed - TODO Robert review - TODO Mike
-* [x] - Sampling - Mike - Julie reviewed
+* [x] - Sampling - Mike - Julie reviewed - Mike synthesized - DONE
 ---
 * [x] - Preregistration - Tom - Mike reviewed - Tom synthesized - DONE 
 * [x] - Data collection - Rondeline & Mike - Tom review - DONE
