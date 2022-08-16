@@ -10,11 +10,11 @@ Possible reviewers:
 * Design - Michelle Nuijten
 * Sampling - Julia Rohrer? 
 ---
-* Preregistration - Marjan Bakker - Anne Schiel? 
+* Preregistration - Marjan Bakker - Anne Scheel? 
 * Data collection & Project management - Russ Poldrack?
 ---
 * Visualization - Claus Wilke? 
-* Writing - Frederick Aust?
+* Writing - Frederick Aust? Kristin Sainani
 * Meta-analysis - Wolfgang Viechtbauer? Ivan Rokovic? 
 ---
 
