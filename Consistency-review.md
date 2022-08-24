@@ -8,7 +8,7 @@
 
 ### notation (minor)
 @mcfrank
-- note issue of beta
+- note issue of beta (MM proposed a resolution on 2022-8-24 on branch "maya")
 
 ### code and technical tool connections
 @mikabr
