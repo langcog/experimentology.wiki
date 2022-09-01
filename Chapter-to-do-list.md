@@ -2,7 +2,7 @@
 
 Who's working on what at the moment?
 
-* [x] - Experiments - Mike - Nicholas  [draft ready] - TODO Mike
+* [x] - Experiments - Mike - Nicholas - DONE
 * [x] - Theory - Mike - Nicholas reviewed - TODO Mike
 * [x] - Replication - Mike - Maya reviewed - Mike - DONE
 * [x] - Ethics - Rondeline - Mike edited - TODO Rondeline
