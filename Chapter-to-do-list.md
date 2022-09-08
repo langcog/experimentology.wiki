@@ -3,13 +3,13 @@
 Who's working on what at the moment?
 
 * [x] - Experiments - Mike - Nicholas - DONE
-* [x] - Theory - Mike - Nicholas reviewed - TODO Mike
+* [x] - Theory - Mike - Nicholas reviewed - DONE
 * [x] - Replication - Mike - Maya reviewed - Mike - DONE
 * [x] - Ethics - Rondeline - Mike edited - TODO Rondeline
 ---
 * [x] - Estimation - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized - DONE
 * [x] - Inference - Mike, Maya, Nicholas - Julie reviewed - Mike synthesized - DONE
-* [x] - Models - Maya & Mike - Mike - Maya reviewed - TODO Mike
+* [x] - Models - Maya & Mike - Mike - Maya reviewed - DONE
 ---
 * [x] - Measurement - Mike - TODO Robert review - 
 * [x] - Design - Mike - Nicholas reviewed - TODO Robert review - TODO Mike
@@ -21,7 +21,7 @@ Who's working on what at the moment?
 ---
 * [x] - Visualization - Robert - Mike reviewed - TODO Robert
 * [X] - Writing - Tom - TODO Mike
-* [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya and Nicholas integrated - DRAFT DONE
+* [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya and Nicholas integrated - DONE
 * [ ] - Conclusions
 ---
 * [x] - github
