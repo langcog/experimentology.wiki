@@ -19,7 +19,7 @@
 - check and consolidate
 - add when required
 
-### further readings
+### further readings - DONE
 - need to add 2-3 recommended readings in a box
 
 ### notation (minor) - DONE
