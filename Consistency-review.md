@@ -6,10 +6,6 @@
 - could do them in draw.io - look a little cleaner
 - add some to the text-heavy chapters (e.g., replication, ethics, etc.)
 
-### notation (minor)
-@mcfrank
-- note issue of beta (MM proposed a resolution on 2022-8-24 on branch "maya")
-
 ### code and technical tool connections
 @mikabr
 - hide-able boxes with code to implement
@@ -25,3 +21,7 @@
 
 ### further readings
 - need to add 2-3 recommended readings in a box
+
+### notation (minor) - DONE
+@mcfrank
+- note issue of beta (MM proposed a resolution on 2022-8-24 on branch "maya")
