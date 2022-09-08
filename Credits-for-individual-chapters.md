@@ -13,7 +13,7 @@ Key: W - wrote primary draft, C - cowrote primary draft, E - edits
 * Inference - Mike (W), Maya (C), Julie (E) 
 * Models - Maya (C), Mike (C)
 * Measurement - Mike (W)
-* Design - Mike (W)
+* Design - Mike (W), Nicholas (E)
 * Sampling - Mike (W), Julie (E)
 * Preregistration - Tom (W), Mike (E)
 * Data collection - Rondeline (C), Mike (C)
@@ -21,7 +21,7 @@ Key: W - wrote primary draft, C - cowrote primary draft, E - edits
 * Visualization - Robert (W) - Mike (E)
 * Writing - Tom (W)
 * Meta-analysis - Nicholas (C), Maya (C), Mike (E)
-* Conclusions
+* Conclusions - Mike (W)
 * github - Julie (W), Mike (E)
 * markdown - Mike (W), Julie (E)
 * tidyverse - Mike (W), Julie (E)
