@@ -22,7 +22,7 @@ Who's working on what at the moment?
 * [x] - Visualization - Robert - Mike reviewed - TODO Robert
 * [X] - Writing - Tom - TODO Mike
 * [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya and Nicholas integrated - DONE
-* [ ] - Conclusions
+* [ ] - Conclusions - Mike DONE
 ---
 * [x] - github
 * [x] - markdown
