@@ -1,5 +1,3 @@
-# Experimentology book project
-
 Who's working on what at the moment?
 
 * [x] - Experiments - Mike - Nicholas - DONE
