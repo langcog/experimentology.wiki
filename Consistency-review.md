@@ -1,6 +1,3 @@
-### learning goals
-- check on consistency with text and revise
-
 ### illustrations 
 @mcfrank
 - could do them in draw.io - look a little cleaner
@@ -18,6 +15,9 @@
 ### exercises
 - check and consolidate
 - add when required
+
+### learning goals - DONE
+- check on consistency with text and revise
 
 ### further readings - DONE
 - need to add 2-3 recommended readings in a box
