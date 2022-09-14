@@ -10,15 +10,15 @@ Who's working on what at the moment?
 * [x] - Models - Maya & Mike - Mike - Maya reviewed - DONE
 ---
 * [x] - Measurement - Mike - TODO Robert review - 
-* [x] - Design - Mike - Nicholas reviewed - TODO Robert review - TODO Mike
+* [x] - Design - Mike - Nicholas reviewed - TODO Robert review - DONE
 * [x] - Sampling - Mike - Julie reviewed - Mike synthesized - DONE
 ---
 * [x] - Preregistration - Tom - Mike reviewed - Tom synthesized - DONE 
 * [x] - Data collection - Rondeline & Mike - Tom review - DONE
 * [x] - Project management - Mike - Tom reviewed - Mike integrated - DONE
 ---
-* [x] - Visualization - Robert - Mike reviewed - TODO Robert
-* [X] - Writing - Tom - TODO Mike
+* [x] - Visualization - Robert - Mike reviewed - TODO Robert - DONE
+* [X] - Writing - Tom - TODO Mike - DONE
 * [x] - Meta-analysis - Nicholas and Maya - Mike reviewed - Maya and Nicholas integrated - DONE
 * [ ] - Conclusions - Mike DONE
 ---
