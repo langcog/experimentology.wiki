@@ -10,7 +10,7 @@ Need to check that people feel their work is represented appropriately. Check of
 * [ ] - Models - 
 ---
 * [ ] - Measurement - 
-* [x] - Design - Phillips, Ong, Kovacs paper discussion?
+* [x] - Design - Desmond Ong, Rebecca Saxe, Greg Walton
 * [ ] - Sampling - 
 ---
 * [ ] - Preregistration - 
