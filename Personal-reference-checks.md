@@ -2,7 +2,7 @@ Need to check that people feel their work is represented appropriately. Check of
 
 * [ ] - Experiments - 
 * [ ] - Theory - 
-* [ ] - Replication - 
+* [x] - Replication - Simmons
 * [ ] - Ethics - 
 ---
 * [ ] - Estimation - 
