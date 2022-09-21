@@ -3,11 +3,6 @@
 - could do them in draw.io - look a little cleaner
 - add some to the text-heavy chapters (e.g., replication, ethics, etc.)
 
-### code and technical tool connections
-@mikabr
-- hide-able boxes with code to implement
-- connections to technical tools in appendix
-
 ### themes 
 - take themes from intro and highlight (visually?) when they are talked about in each chapter (and maybe which themes are most important in each chapter) 
 - could we use some kind of tag highlighting? 
@@ -15,6 +10,11 @@
 ### exercises
 - check and consolidate
 - add when required
+
+### code and technical tool connections - DONE
+@mikabr
+- hide-able boxes with code to implement
+- connections to technical tools in appendix
 
 ### learning goals - DONE
 - check on consistency with text and revise
