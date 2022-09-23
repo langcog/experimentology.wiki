@@ -1,17 +1,17 @@
 Need to check that people feel their work is represented appropriately. Check off a reference when you have written to the person referenced in a particular chapter. 
 
-* [ ] - Experiments - 
-* [ ] - Theory - 
+* [ ] - Experiments - NONE
+* [ ] - Theory - NONE
 * [x] - Replication - Simmons
 * [ ] - Ethics - 
 ---
-* [ ] - Estimation - 
-* [ ] - Inference - 
-* [ ] - Models - 
+* [ ] - Estimation - NONE
+* [ ] - Inference - NONE
+* [ ] - Models - NONE
 ---
 * [ ] - Measurement - 
 * [x] - Design - Desmond Ong, Rebecca Saxe, Greg Walton
-* [ ] - Sampling - 
+* [X] - Sampling - Majid
 ---
 * [ ] - Preregistration - 
 * [ ] - Data collection - 
@@ -19,4 +19,4 @@ Need to check that people feel their work is represented appropriately. Check of
 ---
 * [ ] - Visualization - 
 * [X] - Writing - Julia Strand
-* [ ] - Meta-analysis - Paluck
+* [X] - Meta-analysis - Paluck
