@@ -1,15 +1,15 @@
-### illustrations 
-@mcfrank
-- could do them in draw.io - look a little cleaner
-- add some to the text-heavy chapters (e.g., replication, ethics, etc.)
-
 ### themes 
 - take themes from intro and highlight (visually?) when they are talked about in each chapter (and maybe which themes are most important in each chapter) 
 - could we use some kind of tag highlighting? 
 
-### exercises
+### discussion questions
 - check and consolidate
 - add when required
+
+### illustrations - DONE
+@mcfrank
+- stayed with line drawings for now
+- could still add some to the text-heavy chapters (e.g., replication, ethics, etc.)
 
 ### code and technical tool connections - DONE
 @mikabr
