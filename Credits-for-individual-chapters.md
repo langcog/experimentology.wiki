@@ -3,7 +3,7 @@
 Goal is to track contributions to each part of the manuscript. Feel free to edit, this is just so we don't lose track of who's contributed to what. 
 
 Key: W - wrote primary draft, C - cowrote primary draft, E - edits, F - final proofing
-rondeline, nicholas, tom, maya, mika, robert, julie, mike
+
 * Intro - Mike (W)
 * Experiments - Mike (W), Nicholas (E), 
 * Theory - Mike (W), Nicholas (E)
